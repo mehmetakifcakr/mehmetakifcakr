@@ -9,6 +9,18 @@
   <a href="https://orcid.org/0009-0008-9355-7559">ORCID</a>
 </p>
 
+## Try a control lab example
+
+How long does a motor take to settle after its target speed changes? [Step Response Lab](https://github.com/mehmetakifcakr/step-response-lab) estimates settling time, rise time and overshoot from a CSV recording. Try the synthetic capture with Python 3.10+:
+
+```sh
+git clone https://github.com/mehmetakifcakr/step-response-lab.git
+cd step-response-lab
+python3 step_response_lab.py examples/sample.csv
+```
+
+Working with regularly sampled sensor data? [Sensor Log Audit](https://github.com/mehmetakifcakr/sensor-log-audit) checks the quality of your CSV before analysis.
+
 ## About
 
 I'm a **mechatronics engineering student at Manisa Celal Bayar University**, based in **Izmir, Türkiye**. I build and document open-source projects at the intersection of robotics, embedded systems and software.
