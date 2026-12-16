@@ -120,10 +120,10 @@ def dashboard(data, calendar_svg, stats):
     def square(x, y, color, delay):
         parts.append(f'<rect class="pop" style="animation-delay:{delay:.2f}s" x="{x}" y="{y}" width="12" height="12" rx="2" fill="{color}"/>')
 
-    mint = "#66e5ac"
+    mint = "#39d353"
     for x, width, title in [(0, 486, "Public activity"), (498, 502, "Languages by code size"), (0, 1000, summary)]:
         y, height = (226, 78) if title == summary else (0, 215)
-        parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" fill="#0d1520" rx="14"/>')
+        parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" fill="#0d1117" rx="14"/>')
         label(x+22, y+32, title, 18, mint)
     values = [("Contributions", sum(d["count"] for d in days)), ("Active days", sum(d["count"] > 0 for d in days))]
     if stats:
