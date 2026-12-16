@@ -28,7 +28,7 @@ On the bundled synthetic capture, the 10–90% rise time is **0.87 s**, settling
 ## Open-source activity
 
 <a href="https://github.com/mehmetakifcakr?tab=overview">
-  <img src="./contrib-heatmap.svg" width="100%" alt="Public GitHub contribution calendar with totals and active days" />
+  <img src="./contrib-heatmap.svg" width="100%" alt="Public activity, language percentages and longest streak in the displayed calendar" />
 </a>
 
 <p align="center">
@@ -40,4 +40,4 @@ On the bundled synthetic capture, the 10–90% rise time is **0.87 s**, settling
 
 <img src="./assets/grid/footer.svg" width="100%" alt="git push origin main · Everything up-to-date" />
 
-<sub>Public contribution data is refreshed by GitHub Actions. · Visual inspiration: <a href="https://striped-carriage-b4a.notion.site/Github-Readme-437a8b9a2ac6804d831cdb22b9b22556">Github Readme.</a></sub>
+<sub>Language shares use bytes across public, non-fork repositories. Repo and star counts cover the same projects. Contributions and streaks cover the dates shown. Updated daily via GitHub Actions. · Visual inspiration: <a href="https://striped-carriage-b4a.notion.site/Github-Readme-437a8b9a2ac6804d831cdb22b9b22556">Github Readme.</a></sub>
