@@ -1,5 +1,11 @@
 <img src="./assets/grid/header.svg" width="100%" alt="Mehmet Akif ÇAKIR — Mechatronics engineering student in Izmir, Türkiye" />
 
+<a href="https://mehmetakifcakr.github.io/pivot-margin/"><img width="100%" src="https://raw.githubusercontent.com/mehmetakifcakr/pivot-margin/main/preview.svg" alt="Pivot Margin — interactive four-bar tolerance lab. Open the demo." /></a>
+
+**[Try Pivot Margin](https://mehmetakifcakr.github.io/pivot-margin/)** · [Inspect the 180° gap](https://mehmetakifcakr.github.io/pivot-margin/?angle=180&view=worst) · [Source and equations](https://github.com/mehmetakifcakr/pivot-margin)
+
+A four-bar linkage can rotate on paper and still fail to close after machining. In this example, ±0.5 mm per link turns a 1 mm reserve into a 1 mm gap. Try the suggested coupler and watch the margin change.
+
 <img src="./assets/grid/about.svg" width="100%" alt="Control experiments, sensor logs, embedded recovery and robotics at Manisa Celal Bayar University" />
 
 <img src="./assets/grid/stack.svg" width="100%" alt="Python, Rust, C++, Arduino, ESP32, Git, GitHub Actions and CAD" />
@@ -15,32 +21,13 @@
   <a href="https://github.com/mehmetakifcakr/OpenRobotKit"><img src="./assets/grid/OpenRobotKit.svg" width="49%" alt="OpenRobotKit — Explore a Python motor interface for robotics prototypes." /></a>
 </p>
 
-### Choose a PWM timer setting
+### Bench tools
 
-[PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner) compares frequency error and duty resolution. From the project root, run `python3 timer.py 16000000 1000 --bits 8 --divisors 1 8 64 256 1024`. A divider of **64** and TOP of **249** give exactly **1 kHz** under the single-slope model.
-
-### Check an encoder trace
-
-[Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit) flags ambiguous transitions in quadrature encoder logs. With Python 3.10+, try the two synthetic captures:
-
-```sh
-git clone https://github.com/mehmetakifcakr/encoder-edge-audit.git
-cd encoder-edge-audit
-python3 encoder.py sample.csv
-python3 encoder.py jump.csv
-```
-
-The first capture gives **4 net edges**. The second flags a two-bit jump at **10 µs** and exits with status 1 because the direction is ambiguous.
-
-### Run a control experiment
-
-```sh
-git clone https://github.com/mehmetakifcakr/step-response-lab.git
-cd step-response-lab
-python3 step_response_lab.py examples/sample.csv --json
-```
-
-On the bundled synthetic capture, the 10–90% rise time is **0.87 s**, settling time is **1.40 s** with a 2% band, and overshoot is **1%**. Requires Python 3.10+.
+| Experiment | What to try |
+| --- | --- |
+| [PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner) | Find a 1 kHz timer setting for a 16 MHz clock. Compare frequency error and duty resolution. |
+| [Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit) | Compare two quadrature traces and locate an ambiguous jump at 10 µs. |
+| [Step Response Lab](https://github.com/mehmetakifcakr/step-response-lab) | Run `python3 step_response_lab.py examples/sample.csv` for a 0.87 s rise time and 1% overshoot. |
 
 ## Open-source activity
 
