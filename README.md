@@ -15,6 +15,19 @@
   <a href="https://github.com/mehmetakifcakr/OpenRobotKit"><img src="./assets/grid/OpenRobotKit.svg" width="49%" alt="OpenRobotKit — Explore a Python motor interface for robotics prototypes." /></a>
 </p>
 
+### Check an encoder trace
+
+[Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit) flags ambiguous transitions in quadrature encoder logs. With Python 3.10+, try the two synthetic captures:
+
+```sh
+git clone https://github.com/mehmetakifcakr/encoder-edge-audit.git
+cd encoder-edge-audit
+python3 encoder.py sample.csv
+python3 encoder.py jump.csv
+```
+
+The first capture gives **4 net edges**. The second flags a two-bit jump at **10 µs** and exits with status 1 because the direction is ambiguous.
+
 ### Run a control experiment
 
 ```sh
