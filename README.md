@@ -15,6 +15,10 @@
   <a href="https://github.com/mehmetakifcakr/OpenRobotKit"><img src="./assets/grid/OpenRobotKit.svg" width="49%" alt="OpenRobotKit — Explore a Python motor interface for robotics prototypes." /></a>
 </p>
 
+### Choose a PWM timer setting
+
+[PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner) compares frequency error and duty resolution. From the project root, run `python3 timer.py 16000000 1000 --bits 8 --divisors 1 8 64 256 1024`. A divider of **64** and TOP of **249** give exactly **1 kHz** under the single-slope model.
+
 ### Check an encoder trace
 
 [Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit) flags ambiguous transitions in quadrature encoder logs. With Python 3.10+, try the two synthetic captures:
