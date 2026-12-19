@@ -1,47 +1,38 @@
-<img src="./assets/grid/header.svg" width="100%" alt="Mehmet Akif ÇAKIR — Mechatronics engineering student in Izmir, Türkiye" />
+# Mehmet Akif Çakır
 
-<a href="https://mehmetakifcakr.github.io/pivot-margin/"><img width="100%" src="https://raw.githubusercontent.com/mehmetakifcakr/pivot-margin/main/preview.svg" alt="Pivot Margin — interactive four-bar tolerance lab. Open the demo." /></a>
+I'm a **Mechatronics Engineering student at Manisa Celal Bayar University**. I write Python tools to check sensor data and measure control responses, build embedded decision logic in Rust (`no_std`), and use JavaScript to explore mechanism geometry.
 
-**[Try Pivot Margin](https://mehmetakifcakr.github.io/pivot-margin/)** · [Inspect the 180° gap](https://mehmetakifcakr.github.io/pivot-margin/?angle=180&view=worst) · [Source and equations](https://github.com/mehmetakifcakr/pivot-margin)
+I'm looking for **internships in robotics, embedded software or control systems** and welcome open-source collaborations.
 
-A four-bar linkage can rotate on paper and still fail to close after machining. In this example, ±0.5 mm per link turns a 1 mm reserve into a 1 mm gap. Try the suggested coupler and watch the margin change.
+[Portfolio](https://macakr.me/) · [CV](https://macakr.me/cv/) · [LinkedIn](https://www.linkedin.com/in/ma-cakr/) · [Email](mailto:mehmetakifcakrr@gmail.com) · [ORCID](https://orcid.org/0009-0008-9355-7559)
 
-<img src="./assets/grid/about.svg" width="100%" alt="Control experiments, sensor logs, embedded recovery and robotics at Manisa Celal Bayar University" />
+## Can a four-bar linkage miss by 1 mm?
 
-<img src="./assets/grid/stack.svg" width="100%" alt="Python, Rust, C++, Arduino, ESP32, Git, GitHub Actions and CAD" />
+In **Pivot Margin**, the nominal design closes with 1 mm to spare. Allow ±0.5 mm on each link and one possible assembly needs 156 mm of reach at 180° but has only 155 mm.
 
-## Featured projects
+[**Inspect the gap at 180°**](https://macakr.me/pivot-margin/?angle=180&view=worst) · [Source and equations](https://github.com/mehmetakifcakr/pivot-margin)
 
-<p align="center">
-  <a href="https://github.com/mehmetakifcakr/recovertick"><img src="./assets/grid/recovertick.svg" width="49%" alt="RecoverTick — Bound retries and replay decisions in an embedded controller." /></a>
-  <a href="https://github.com/mehmetakifcakr/step-response-lab"><img src="./assets/grid/step-response-lab.svg" width="49%" alt="Step Response Lab — Measure rise time, settling time and overshoot from a CSV capture." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/mehmetakifcakr/sensor-log-audit"><img src="./assets/grid/sensor-log-audit.svg" width="49%" alt="Sensor Log Audit — Find gaps, invalid samples and timestamp errors before analysis." /></a>
-  <a href="https://github.com/mehmetakifcakr/OpenRobotKit"><img src="./assets/grid/OpenRobotKit.svg" width="49%" alt="OpenRobotKit — Explore a Python motor interface for robotics prototypes." /></a>
-</p>
+<a href="https://macakr.me/pivot-margin/?angle=180&amp;view=worst"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehmetakifcakr/pivot-margin/main/preview.svg">
+  <img src="https://raw.githubusercontent.com/mehmetakifcakr/pivot-margin/main/preview.svg" width="100%" alt="Four-bar linkage and closure margin before and after changing the coupler">
+</picture></a>
 
-### Bench tools
+Select **Try 120 mm coupler**. The worst-case margin increases to **+24 mm**.
 
-| Experiment | What to try |
-| --- | --- |
-| [PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner) | Find a 1 kHz timer setting for a 16 MHz clock. Compare frequency error and duty resolution. |
-| [Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit) | Compare two quadrature traces and locate an ambiguous jump at 10 µs. |
-| [Step Response Lab](https://github.com/mehmetakifcakr/step-response-lab) | Run `python3 step_response_lab.py examples/sample.csv` for a 0.87 s rise time and 1% overshoot. |
+## Embedded systems and control
 
-## Open-source activity
+**[RecoverTick](https://github.com/mehmetakifcakr/recovertick) · Rust**  
+What should a controller do when a motor is unavailable? The [simulated motor](https://github.com/mehmetakifcakr/recovertick/blob/main/examples/motor.rs) retries at ticks 4 and 7, then verifies the decision log by replaying it. Run `cargo run --example motor --locked`. [CI](https://github.com/mehmetakifcakr/recovertick/actions/workflows/ci.yml) · [Licenses](https://github.com/mehmetakifcakr/recovertick#license)
 
-<a href="https://github.com/mehmetakifcakr?tab=overview">
-  <img src="./contrib-heatmap.svg" width="100%" alt="Public activity, language percentages and longest streak in the displayed calendar" />
-</a>
+**[Step Response Lab](https://github.com/mehmetakifcakr/step-response-lab) · Python**  
+Run `python3 step_response_lab.py examples/sample.csv`. The included trace gives a 10–90% rise time of **0.87 s**, a settling time of **1.4 s** and **1%** overshoot.
 
-<p align="center">
-  <a href="https://mehmetakifcakr.github.io/mehmetakifcakir.github.io/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/ma-cakr/">LinkedIn</a> ·
-  <a href="mailto:mehmetakifcakrr@gmail.com">Email</a> ·
-  <a href="https://orcid.org/0009-0008-9355-7559">ORCID</a>
-</p>
+## Signals and timing
 
-<img src="./assets/grid/footer.svg" width="100%" alt="git push origin main · Everything up-to-date" />
+Run each example from its repository root with Python 3.10 or newer.
 
-<sub>Language shares use bytes across public, non-fork repositories. Repo and star counts cover the same projects. Contributions and streaks cover the dates shown. Updated daily via GitHub Actions. · Visual inspiration: <a href="https://striped-carriage-b4a.notion.site/Github-Readme-437a8b9a2ac6804d831cdb22b9b22556">Github Readme.</a></sub>
+- **[Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit)** — Run `python3 encoder.py jump.csv`. At **10 µs**, both bits change from `00` to `11`. The decoder flags the direction as ambiguous.
+- **[PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner)** — [Try the 16 MHz example](https://github.com/mehmetakifcakr/pwm-timer-planner#try-a-16-mhz-timer). A prescaler of 64 and TOP of 249 produce **1 kHz** with 250 counts per period.
+- **[Sensor Log Audit](https://github.com/mehmetakifcakr/sensor-log-audit)** — Run `python3 sensor_log_audit.py examples/sample.csv --period 1`. Change one timestamp in a copy and rerun the check to see how it reports gaps.
+
+[More robotics and CAD projects](https://macakr.me/projects/) · [Türkçe portföy](https://macakr.me/tr/)
