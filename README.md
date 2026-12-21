@@ -31,6 +31,7 @@ Run `python3 step_response_lab.py examples/sample.csv`. The included trace gives
 
 Run each example from its repository root with Python 3.10 or newer.
 
+- **[Debounce Window](https://github.com/mehmetakifcakr/debounce-window)** — Run `python3 debounce.py examples/press.json`. Delays of **81–130 µs** filter the initial bounce and meet both timing targets. Add `--delay 80` to see the early press.
 - **[Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit)** — Run `python3 encoder.py jump.csv`. At **10 µs**, both bits change from `00` to `11`. The decoder flags the direction as ambiguous.
 - **[PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner)** — [Try the 16 MHz example](https://github.com/mehmetakifcakr/pwm-timer-planner#try-a-16-mhz-timer). A prescaler of 64 and TOP of 249 produce **1 kHz** with 250 counts per period.
 - **[Sensor Log Audit](https://github.com/mehmetakifcakr/sensor-log-audit)** — Run `python3 sensor_log_audit.py examples/sample.csv --period 1`. Change one timestamp in a copy and rerun the check to see how it reports gaps.
