@@ -31,6 +31,7 @@ Run `python3 step_response_lab.py examples/sample.csv`. The included trace gives
 
 Run each example from its repository root with Python 3.10 or newer.
 
+- **[FIFO Phase](https://github.com/mehmetakifcakr/fifo-phase)** — Run `python3 fifo.py burst.csv --period-us 5 --batch 5`. Shifting the first read by **2 µs** raises peak occupancy from **3 to 5 bytes** for the same burst.
 - **[Debounce Window](https://github.com/mehmetakifcakr/debounce-window)** — Run `python3 debounce.py examples/press.json`. Delays of **81–130 µs** filter the initial bounce and meet both timing targets. Add `--delay 80` to see the early press.
 - **[Encoder Edge Audit](https://github.com/mehmetakifcakr/encoder-edge-audit)** — Run `python3 encoder.py jump.csv`. At **10 µs**, both bits change from `00` to `11`. The decoder flags the direction as ambiguous.
 - **[PWM Timer Planner](https://github.com/mehmetakifcakr/pwm-timer-planner)** — [Try the 16 MHz example](https://github.com/mehmetakifcakr/pwm-timer-planner#try-a-16-mhz-timer). A prescaler of 64 and TOP of 249 produce **1 kHz** with 250 counts per period.
