@@ -6,116 +6,7 @@
 <text x="520" y="32" fill="#39d353" font-size="18">Languages by code size</text>
 <rect x="0" y="226" width="1000" height="78" fill="#0d1117" rx="14"/>
 <text x="22" y="258" fill="#39d353" font-size="18">Longest streak in this calendar · 4 days · 2026-12-19 – 2026-12-22</text>
-<rect class="pop" style="animation-delay:0.00s" x="521" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.02s" x="536" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.04s" x="551" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.05s" x="566" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.07s" x="581" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.09s" x="596" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.11s" x="611" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.13s" x="626" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.14s" x="641" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.16s" x="656" y="48" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.18s" x="521" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.20s" x="536" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.22s" x="551" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.23s" x="566" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.25s" x="581" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.27s" x="596" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.29s" x="611" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.31s" x="626" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.32s" x="641" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.34s" x="656" y="63" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.36s" x="521" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.38s" x="536" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.40s" x="551" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.41s" x="566" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.43s" x="581" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.45s" x="596" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.47s" x="611" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.49s" x="626" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.50s" x="641" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.52s" x="656" y="78" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.54s" x="521" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.56s" x="536" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.58s" x="551" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.59s" x="566" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.61s" x="581" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.63s" x="596" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.65s" x="611" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.67s" x="626" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.68s" x="641" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.70s" x="656" y="93" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.72s" x="521" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.74s" x="536" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.76s" x="551" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.77s" x="566" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.79s" x="581" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.81s" x="596" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.83s" x="611" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.85s" x="626" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.86s" x="641" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.88s" x="656" y="108" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.90s" x="521" y="123" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.92s" x="536" y="123" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.94s" x="551" y="123" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.95s" x="566" y="123" width="12" height="12" rx="2" fill="#39d353"/>
-<text x="694" y="68" fill="#39d353" font-size="16">Python</text>
-<text x="899" y="68" fill="#edf6fa" font-size="16">53.68%</text>
-<rect class="pop" style="animation-delay:0.97s" x="581" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:0.99s" x="596" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.01s" x="611" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.03s" x="626" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.04s" x="641" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.06s" x="656" y="123" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.08s" x="521" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.10s" x="536" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.12s" x="551" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.13s" x="566" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.15s" x="581" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.17s" x="596" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.19s" x="611" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.21s" x="626" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.22s" x="641" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.24s" x="656" y="138" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.26s" x="521" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.28s" x="536" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.30s" x="551" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.31s" x="566" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.33s" x="581" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<rect class="pop" style="animation-delay:1.35s" x="596" y="153" width="12" height="12" rx="2" fill="#67baff"/>
-<text x="694" y="97" fill="#67baff" font-size="16">Rust</text>
-<text x="899" y="97" fill="#edf6fa" font-size="16">22.00%</text>
-<rect class="pop" style="animation-delay:1.37s" x="611" y="153" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.39s" x="626" y="153" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.40s" x="641" y="153" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.42s" x="656" y="153" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.44s" x="521" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.46s" x="536" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.48s" x="551" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.49s" x="566" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.51s" x="581" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.53s" x="596" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<rect class="pop" style="animation-delay:1.55s" x="611" y="168" width="12" height="12" rx="2" fill="#ffba70"/>
-<text x="694" y="126" fill="#ffba70" font-size="16">JavaScript</text>
-<text x="899" y="126" fill="#edf6fa" font-size="16">11.75%</text>
-<rect class="pop" style="animation-delay:1.57s" x="626" y="168" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.58s" x="641" y="168" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.60s" x="656" y="168" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.62s" x="521" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.64s" x="536" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.66s" x="551" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.67s" x="566" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.69s" x="581" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.71s" x="596" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<rect class="pop" style="animation-delay:1.73s" x="611" y="183" width="12" height="12" rx="2" fill="#cb9eff"/>
-<text x="694" y="155" fill="#cb9eff" font-size="16">HTML</text>
-<text x="899" y="155" fill="#edf6fa" font-size="16">9.29%</text>
-<rect class="pop" style="animation-delay:1.75s" x="626" y="183" width="12" height="12" rx="2" fill="#ff8caa"/>
-<rect class="pop" style="animation-delay:1.76s" x="641" y="183" width="12" height="12" rx="2" fill="#ff8caa"/>
-<rect class="pop" style="animation-delay:1.78s" x="656" y="183" width="12" height="12" rx="2" fill="#ff8caa"/>
-<text x="694" y="184" fill="#ff8caa" font-size="16">CSS</text>
-<text x="899" y="184" fill="#edf6fa" font-size="16">3.28%</text>
+<text x="521" y="90" fill="#edf6fa" font-size="16">GitHub language data unavailable</text>
 <rect class="pop" style="animation-delay:0.00s" x="21" y="124" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.00s" x="37" y="124" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.00s" x="53" y="124" width="12" height="12" rx="2" fill="#39d353"/>
@@ -140,7 +31,7 @@
 <rect class="pop" style="animation-delay:0.60s" x="37" y="49" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.60s" x="53" y="49" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.60s" x="69" y="49" width="12" height="12" rx="2" fill="#39d353"/>
-<text x="21" y="166" fill="#edf6fa" font-size="24">79</text>
+<text x="21" y="166" fill="#edf6fa" font-size="24">80</text>
 <text x="21" y="192" fill="#b9c9d8" font-size="13">Contributions</text>
 <rect class="pop" style="animation-delay:0.15s" x="141" y="124" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.15s" x="157" y="124" width="12" height="12" rx="2" fill="#39d353"/>
@@ -152,30 +43,18 @@
 <rect class="pop" style="animation-delay:0.27s" x="189" y="109" width="12" height="12" rx="2" fill="#39d353"/>
 <text x="141" y="166" fill="#edf6fa" font-size="24">24</text>
 <text x="141" y="192" fill="#b9c9d8" font-size="13">Active days</text>
-<rect class="pop" style="animation-delay:0.30s" x="261" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.30s" x="277" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.30s" x="293" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.30s" x="309" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<text x="261" y="166" fill="#edf6fa" font-size="24">18</text>
-<text x="261" y="192" fill="#b9c9d8" font-size="13">Repos</text>
-<rect class="pop" style="animation-delay:0.45s" x="381" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.45s" x="397" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.45s" x="413" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<rect class="pop" style="animation-delay:0.45s" x="429" y="124" width="12" height="12" rx="2" fill="#39d353"/>
-<text x="381" y="166" fill="#edf6fa" font-size="24">2</text>
-<text x="381" y="192" fill="#b9c9d8" font-size="13">Stars</text>
 <rect class="pop" style="animation-delay:0.00s" x="22" y="274" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.12s" x="38" y="274" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.24s" x="54" y="274" width="12" height="12" rx="2" fill="#39d353"/>
 <rect class="pop" style="animation-delay:0.36s" x="70" y="274" width="12" height="12" rx="2" fill="#39d353"/>
 <svg x="0" y="316" xmlns="http://www.w3.org/2000/svg" width="985" height="248" viewBox="0 0 985 248" role="img" aria-labelledby="title description">
 <title id="title">mehmetakifcakr · Public GitHub activity</title>
-<desc id="description">mehmetakifcakr: 79 contributions across 24 active days; 21 Dec 2025 – 24 Dec 2026. Source: GitHub public contribution calendar.</desc>
+<desc id="description">mehmetakifcakr: 80 contributions across 24 active days; 21 Dec 2025 – 24 Dec 2026. Source: GitHub public contribution calendar.</desc>
 <rect x="0.5" y="0.5" width="984" height="247" rx="14" fill="#0d1117" stroke="#30363d"/>
 <style>text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;}</style>
 <text x="24" y="31" fill="#f0f6fc" font-size="16" font-weight="600">Public GitHub activity</text>
 <text x="961" y="31" text-anchor="end" fill="#8b949e" font-size="11">21 Dec 2025 – 24 Dec 2026</text>
-<text x="24" y="54" fill="#8b949e" font-size="12"><tspan fill="#39d353" font-weight="600">79</tspan> contributions · <tspan fill="#c9d1d9">24</tspan> active days</text>
+<text x="24" y="54" fill="#8b949e" font-size="12"><tspan fill="#39d353" font-weight="600">80</tspan> contributions · <tspan fill="#c9d1d9">24</tspan> active days</text>
 <text x="24" y="111" fill="#8b949e" font-size="10">Mon</text>
 <text x="24" y="145" fill="#8b949e" font-size="10">Wed</text>
 <text x="24" y="179" fill="#8b949e" font-size="10">Fri</text>
@@ -559,7 +438,7 @@
 <rect x="940" y="101" width="12" height="12" rx="2.5" fill="#0e4429" data-date="2026-12-21" data-count="2"><title>2026-12-21: 2 contributions</title></rect>
 <rect x="940" y="118" width="12" height="12" rx="2.5" fill="#0e4429" data-date="2026-12-22" data-count="1"><title>2026-12-22: 1 contribution</title></rect>
 <rect x="940" y="135" width="12" height="12" rx="2.5" fill="#161b22" data-date="2026-12-23" data-count="0"><title>2026-12-23: 0 contributions</title></rect>
-<rect x="940" y="152" width="12" height="12" rx="2.5" fill="#0e4429" data-date="2026-12-24" data-count="3"><title>2026-12-24: 3 contributions</title></rect>
+<rect x="940" y="152" width="12" height="12" rx="2.5" fill="#006d32" data-date="2026-12-24" data-count="4"><title>2026-12-24: 4 contributions</title></rect>
 <text x="24" y="226" fill="#8b949e" font-size="10">Public GitHub contribution activity · Refreshed daily</text>
 <text x="820" y="226" fill="#8b949e" font-size="10">Less</text>
 <rect x="851" y="216" width="11" height="11" rx="2" fill="#161b22"/>
